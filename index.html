@@ -100,12 +100,12 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
     <ul class="pts">
       <li>相場の状態を見分けて、合う形のときだけ入る</li>
       <li>スプレッドと手数料が値動きに対して重いときは入らない</li>
-      <li>伸びる相場では「おかわり」で追加し、利益を追いかける</li>
+      <li>伸びる相場では「ブースト」で小さめに追加し、利益を追いかける</li>
       <li>見送った合図も、入っていたらどうだったか毎週答え合わせ</li>
     </ul>
   </div>
   <div class="tb">
-    <div class="fig" id="fig" role="img" aria-label="押し目で買い、含み益1Rで損切りを建値へ、2Rと3Rでおかわり、最後は利益を追いかける損切りで決済するしくみの図"></div>
+    <div class="fig" id="fig" role="img" aria-label="押し目で買い、含み益1Rで損切りを建値へ、2Rと3Rでブースト（追加）、最後は利益を追いかける損切りで決済するしくみの図"></div>
     <p class="cap">しくみの図です（実際の値動きではありません）。R＝最初の損切りまでの幅。</p>
   </div>
 </div></section>
@@ -288,8 +288,8 @@ const draw = () => {
         ${dot(33, 0, gold, "押し目で買い", 8, 20, "start")}
     <text x="${x(37)}" y="${y(-1) + 18}" fill="${red}" font-size="${narrow ? 12 : 14}">損切り −1R</text>
     ${dot(42, 1.25, ink, narrow ? "+1Rで建値へ" : "+1Rで損切りを建値へ", -8, -14, "end")}
-    ${dot(52, 2.05, grn, "おかわり①", -8, -14, "end")}
-    ${dot(61, 3.05, grn, "おかわり②", -8, -14, "end")}
+    ${dot(52, 2.05, grn, "ブースト①", -8, -14, "end")}
+    ${dot(61, 3.05, grn, "ブースト②", -8, -14, "end")}
     ${narrow ? `<text x="${x(99)}" y="${y(1.75)}" fill="${red}" font-size="12" text-anchor="end">利益を追いかける</text><text x="${x(99)}" y="${y(1.75) + 16}" fill="${red}" font-size="12" text-anchor="end">損切り</text>` : `<text x="${x(93)}" y="${y(2.1)}" fill="${red}" font-size="14" text-anchor="end">利益を追いかける損切り</text>`}
     ${dot(94, 4.35, red, "", 0, 0)}
     ${narrow ? `<text x="${x(99)}" y="${y(3.1)}" fill="${ink}" font-size="12" text-anchor="end">ここで決済</text><text x="${x(99)}" y="${y(3.1) + 16}" fill="${ink}" font-size="12" text-anchor="end">+4.4R</text>` : `<text x="${x(99)}" y="${y(3.0)}" fill="${ink}" font-size="14" text-anchor="end">ここで決済 +4.4R</text>`}
