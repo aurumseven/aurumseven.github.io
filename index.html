@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AURUM SEVEN 体験版</title>
-<meta name="description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準と攻めの2つを試せます。7つのAIが読み取り・学習・監視を受け持ちます。">
+<meta name="description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準モードとターボモードの2つを試せます。7つのAIが読み取り・学習・監視を受け持ちます。">
 <meta name="aurum7-repo" content="aurumseven/aurumseven.github.io">
 <meta name="aurum7-goatcounter" content="">
 <meta name="aurum7-show-from" content="100">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AURUM SEVEN 無料体験版">
-<meta property="og:description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準と攻めの2つを試せます。">
+<meta property="og:description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準モードとターボモードの2つを試せます。">
 <meta property="og:url" content="https://aurumseven.github.io/">
 <meta property="og:image" content="https://aurumseven.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -124,7 +124,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
   <h2>体験版を保存する</h2>
   <div class="cards">
     <div class="card">
-      <h3>体験版・標準</h3>
+      <h3>体験版・標準モード</h3>
       <div class="spec">1回のリスク　押し目 1%・勢いの出始め 2%</div>
       <div><span class="num">約12〜22%</span> <span class="unit">テストでの最大の下落</span></div>
       <div class="spec">デモ口座専用・期限なし・マジック 77701</div>
@@ -133,17 +133,17 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
       <div class="msg" id="m-std" role="status"></div>
     </div>
     <div class="card">
-      <h3>体験版・攻め</h3>
-      <div class="spec">1回のリスク　押し目 2%・勢いの出始め 4%</div>
+      <h3>体験版・ターボモード</h3>
+      <div class="spec">1回のリスク　押し目 2%・勢いの出始め 4%（標準の2倍。増え方も下がり方も大きい）</div>
       <div><span class="num">約24〜40%</span> <span class="unit">テストでの最大の下落</span></div>
       <div class="spec">デモ口座専用・期限なし・マジック 77702</div>
-      <a class="btn" id="b-agr" data-asset="AURUM_SEVEN_Trial_Aggressive.zip" href="#download" aria-disabled="true">準備中</a>
+      <a class="btn" id="b-agr" data-asset="AURUM_SEVEN_Trial_Turbo.zip" href="#download" aria-disabled="true">準備中</a>
       <div class="count" id="c-agr" hidden></div>
       <div class="msg" id="m-agr" role="status"></div>
     </div>
     <div class="card">
       <h3>製品版</h3>
-      <div class="spec">本物の口座で使う版です。中身は体験版と同じで、リスクは標準・攻めから選べます。</div>
+      <div class="spec">本物の口座で使う版です。中身は体験版と同じで、リスクは標準モード・ターボモードから選べます。</div>
       <div class="spec">買った方に、口座番号ごとのライセンスキーと一緒にお渡しします。ご購入とお問い合わせは、このページを紹介した販売者へご連絡ください。</div>
     </div>
   </div>
@@ -184,16 +184,16 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
     <h3>過去で試す（ストラテジーテスター）</h3>
     <p>銘柄はゴールド、時間足は1分足、モデルは「リアルティックに基づいたすべてのティック」にして、期間を選んで回します。体験版でもテスターでは自由に使えます。</p>
     <h3>今の相場で試す（デモ口座）</h3>
-    <p>デモ口座のチャートに付けて、そのまま動かします。決済ごとの記録は共通フォルダの <code>AURUM7_STD_Trades.csv</code>（攻めは <code>AURUM7_AGR_Trades.csv</code>）に残ります。</p>
+    <p>デモ口座のチャートに付けて、そのまま動かします。決済ごとの記録は共通フォルダの <code>AURUM7_STD_Trades.csv</code>（ターボは <code>AURUM7_TURBO_Trades.csv</code>）に残ります。</p>
     <h3>設定</h3>
     <p>既定のままで動きます。見える設定は30ほどで、ログの量（少なめ・ふつう・詳しい）も選べます。</p>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2>標準と攻めの違い</h2>
+  <h2>標準モードとターボモードの違い</h2>
   <div class="scroll"><table>
-    <thead><tr><th>くらべること</th><th>標準</th><th>攻め</th></tr></thead>
+    <thead><tr><th>くらべること</th><th>標準モード</th><th>ターボモード</th></tr></thead>
     <tbody>
       <tr><td>1回のリスク（資金に対して）</td><td class="n">押し目 1%・勢い 2%</td><td class="n">押し目 2%・勢い 4%</td></tr>
       <tr><td>最大の下落（2020〜24年）</td><td class="n">約12%</td><td class="n">約24%</td></tr>
@@ -202,13 +202,13 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
       <tr><td>2020〜24年の資金の増え方</td><td class="n">約2.2倍</td><td class="n">約4.3倍</td></tr>
     </tbody>
   </table></div>
-  <p class="small" style="margin-top:8px">ゴールドの過去のテストの取引記録から、ロットの上限などを入れずに計算したおおよその値です。将来の成績を約束するものではありません。</p>
+  <p class="small" style="margin-top:8px">ゴールドの過去のテストの取引記録から、ロットの上限などを入れずに計算したおおよその値です。将来の成績を約束するものではありません。国内の業者（金は約20倍）では、ロットが証拠金の範囲までになるため、標準モードとターボモードの差は小さくなります。</p>
 </div></section>
 
 <section class="band"><div class="wrap two">
   <div class="risk">
     <h2>リスクについて</h2>
-    <p>自動売買でも、資金が減ることがあります。テストでは、攻めで最大30〜40%の下落がありました。これより大きな下落が起きることもあります。</p>
+    <p>自動売買でも、資金が減ることがあります。テストでは、ターボモードで最大30〜40%の下落がありました。これより大きな下落が起きることもあります。</p>
     <p>本物の口座では、滑りやスプレッドの広がりで、テストより成績が悪くなりやすいです。業者ごとにコストも違います。</p>
     <p>過去のテストやデモの成績は、将来の利益を約束するものではありません。このEAは売買の道具で、投資の助言ではありません。使うかどうか、どれだけの資金で使うかは、ご自身で判断してください。</p>
   </div>
