@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AURUM SEVEN 体験版</title>
-<meta name="description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準と攻めの2つを試せます。">
+<meta name="description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準と攻めの2つを試せます。7つのAIが読み取り・学習・監視を受け持ちます。">
 <meta name="aurum7-repo" content="aurumseven/aurumseven.github.io">
 <meta name="aurum7-goatcounter" content="">
 <meta name="aurum7-show-from" content="100">
@@ -70,6 +70,16 @@ p{margin:0 0 10px;max-width:68ch}
 .stats{margin-top:14px;font-size:15px;color:#f3e3b6}
 .stats b{font-size:18px;color:#fff;font-variant-numeric:tabular-nums}
 .msg{min-height:1.5em;font-size:14px;color:#f3e3b6}
+.ai{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:18px}
+@media(min-width:600px){.ai{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.ai{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.aic{border:1px solid var(--line);border-radius:6px;padding:16px 18px;background:var(--card)}
+.aic .no{font:700 14px "Zen Kaku Gothic New",sans-serif;color:var(--gold);letter-spacing:.04em}
+.aic h3{margin:4px 0 6px}
+.aic p{margin:0;font-size:15px;color:var(--mute);max-width:none}
+.aic.guard{margin-top:14px;background:var(--gold2);border-color:transparent;display:grid;gap:4px 24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.aic.guard{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center}}
+.aic.guard p{color:var(--ink)}
 .note{font-size:14px;color:#ddd2bb;margin-top:14px;max-width:80ch}
 .two{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -101,7 +111,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
       <li>相場の状態を見分けて、合う形のときだけ入る</li>
       <li>スプレッドと手数料が値動きに対して重いときは入らない</li>
       <li>伸びる相場では「ブースト」で小さめに追加し、利益を追いかける</li>
-      <li>見送った合図も、入っていたらどうだったか毎週答え合わせ</li>
+      <li>7つのAIが、相場の読み取りから学習・監視までを受け持つ</li>
     </ul>
   </div>
   <div class="tb">
@@ -139,6 +149,21 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
   </div>
   <p class="stats" id="stats" hidden></p>
   <p class="note">体験版は、テスターとデモ口座では製品版と同じように動き、本物の口座では起動しません。2つを比べるなら、デモ口座を2つ用意して1つずつ付けると、増え方と下がり方の違いがよくわかります。</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>7つのAI</h2>
+  <p class="lead" style="margin-top:0">AURUM SEVEN の「SEVEN」は、7つのAI（自動で判断・学習する仕組み）のことです。いつ入っていつ出るかのルールは検証した形のまま変えず、その上で、読み取り・学習・監視を受け持ちます。攻めの6つと、守りの1つです。</p>
+  <div class="ai">
+    <div class="aic"><span class="no">AI-1</span><h3>相場を読む</h3><p>強トレンド・トレンド・移行・レンジの4つの状態を見分けて、合う形のときだけ入ります。</p></div>
+    <div class="aic"><span class="no">AI-2</span><h3>成績から学ぶ</h3><p>型ごとの最近の成績から、ロットを0.25〜1.5倍に調整します。</p></div>
+    <div class="aic"><span class="no">AI-3</span><h3>業者と約定を学ぶ</h3><p>業者を見分け、手数料とサーバー時間を約定から覚えます。滑りが大きいときはロットを抑えます。</p></div>
+    <div class="aic"><span class="no">AI-4</span><h3>予測する</h3><p>取引の結果から学ぶ予測です。本番で効き目が確かめられたときだけ、ロットの調整に使います。</p></div>
+    <div class="aic"><span class="no">AI-5</span><h3>答え合わせ</h3><p>見送った合図が「入っていたらどうだったか」を記録して、見送りの条件が正しいかを確かめ続けます。</p></div>
+    <div class="aic"><span class="no">AI-6</span><h3>コストを学ぶ</h3><p>AI-5 の答え合わせから、口座ごとにコストの上限を調整します。確かめてから一段ずつ動かします。</p></div>
+  </div>
+  <div class="aic guard"><div><span class="no">AI-7</span><h3>監視（守り）</h3></div><p>成績・急変・スプレッド・1日と1週間の損失・資金の下落を見張り、危ないときは新規を止めたり、ロットを小さくしたりします。週末はポジションを持ち越しません。</p></div>
+  <p class="small" style="margin-top:12px">データから学ぶもの（AI-2・3・4・6）と、決まった計算で判断・記録・監視するもの（AI-1・5・7）があります。</p>
 </div></section>
 
 <section class="band"><div class="wrap two">
@@ -193,7 +218,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
     <details><summary>どの業者で使えますか？</summary><p>Vantage と XM で検証しています。OANDA はスプレッドが広いため、入る回数が少なくなります。そのほかの業者でも、手数料・時間・コストを自動で測って合わせます。両建てできる口座がおすすめです。</p></details>
     <details><summary>どれくらいの頻度で取引しますか？</summary><p>相場によって大きく変わります。トレンドが強い年は週に数回から毎日、静かな年は月に数回のこともあります。日本時間の9〜16時は新しく入りません。</p></details>
     <details><summary>勝率はどれくらいですか？</summary><p>テストでは3〜4割ほどです。小さな負けや建値での決済を重ね、伸びるときに大きく取る作りなので、勝率より1回あたりの平均の成績を見てください。</p></details>
-    <details><summary>AIは何をしていますか？</summary><p>型ごとの最近の成績でロットを調整し（AI-2）、取引の結果から学ぶ予測を育て、効き目が本番で確かめられたときだけロットに使います（AI-4）。見送った合図の答え合わせ（AI-5）は、売買を変えずに記録します。</p></details>
+    <details><summary>AIは何をしていますか？</summary><p>上の「7つのAI」のとおりです。いつ入っていつ出るかのルールは変えずに、ロットの調整、コストの見極め、答え合わせ、監視を受け持ちます。AI-4 のロット調整と AI-6 のコスト上限の調整は、本番で効き目が確かめられたときだけ働きます。</p></details>
   </div>
 </div></section>
 
