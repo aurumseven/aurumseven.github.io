@@ -8,6 +8,8 @@
 <meta name="aurum7-repo" content="aurumseven/aurumseven.github.io">
 <meta name="aurum7-goatcounter" content="">
 <meta name="aurum7-show-from" content="100">
+<meta name="aurum7-buy-url" content="">
+<meta name="aurum7-price" content="">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AURUM SEVEN 無料体験版">
 <meta property="og:description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」の無料体験版。MT5のデモ口座とテスターで、標準モードとターボモードの2つを試せます。">
@@ -70,6 +72,9 @@ p{margin:0 0 10px;max-width:68ch}
 .stats{margin-top:14px;font-size:15px;color:#f3e3b6}
 .stats b{font-size:18px;color:#fff;font-variant-numeric:tabular-nums}
 .msg{min-height:1.5em;font-size:14px;color:#f3e3b6}
+.card .legal{font-size:13px;color:#ddd2bb}
+.card .legal a,footer a{color:inherit}
+.card .legal a:focus-visible,footer a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
 .ai{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:18px}
 @media(min-width:600px){.ai{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:900px){.ai{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -144,7 +149,11 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
     <div class="card">
       <h3>製品版</h3>
       <div class="spec">本物の口座で使う版です。中身は体験版と同じで、モードは標準・ターボ・<b>ハイブリッド</b>（元手を守るターボ）から選べ、最初はハイブリッドになっています。</div>
-      <div class="spec">買った方に、口座番号ごとのライセンスキーと一緒にお渡しします。ご購入とお問い合わせは、このページを紹介した販売者へご連絡ください。</div>
+      <div class="spec buy-off">買った方に、口座番号ごとのライセンスキーと一緒にお渡しします。ご購入とお問い合わせは、このページを紹介した販売者へご連絡ください。</div>
+      <div class="buy-on" id="price-row" hidden><span class="num" id="price"></span> <span class="unit">税込・買い切り・口座1つ分</span></div>
+      <div class="spec buy-on" hidden>クレジットカードでお支払いのときに、使うMT5の口座番号を入れてください。その口座番号のライセンスキーと製品版を、メールでお送りします。</div>
+      <a class="btn buy-on" id="b-buy" href="#download" hidden>クレジットカードで買う</a>
+      <div class="legal buy-on" hidden><a href="tokushoho.html">特定商取引法に基づく表記</a>（お届けの時期・返金など）</div>
     </div>
   </div>
   <p class="stats" id="stats" hidden></p>
@@ -223,7 +232,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
   </div>
 </div></section>
 
-<footer class="band"><div class="wrap">AURUM SEVEN 1.00 体験版　投資は自己責任でお願いします。<span id="gcnote" hidden>　このページは訪問の数だけを数えています（だれが見たかは記録しません）。</span></div></footer>
+<footer class="band"><div class="wrap">AURUM SEVEN 1.00 体験版　投資は自己責任でお願いします。<span class="buy-on" hidden>　<a href="tokushoho.html">特定商取引法に基づく表記</a></span><span id="gcnote" hidden>　このページは訪問の数だけを数えています（だれが見たかは記録しません）。</span></div></footer>
 
 <script>
 {
@@ -235,6 +244,14 @@ if (!repo && location.hostname.endsWith(".github.io")) {
 }
 const showFrom = parseInt(meta("aurum7-show-from") || "100", 10), always = location.hash === "#stats";
 const num = n => n.toLocaleString("ja-JP");
+const buyUrl = meta("aurum7-buy-url"), price = parseInt(meta("aurum7-price"), 10);
+if (/^https:\/\/[^\s"'<>]+$/.test(buyUrl)) {
+  document.querySelectorAll(".buy-off").forEach(e => { e.hidden = true; });
+  document.querySelectorAll(".buy-on").forEach(e => { e.hidden = false; });
+  document.getElementById("b-buy").href = buyUrl;
+  if (price > 0) document.getElementById("price").textContent = num(price) + "円";
+  else document.getElementById("price-row").hidden = true;
+}
 const keys = ["std", "agr"], btn = k => document.getElementById("b-" + k);
 const setReady = (k, ok) => {
   const b = btn(k);
