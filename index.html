@@ -95,6 +95,13 @@ td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
 details{border-bottom:1px solid var(--line);padding:12px 0}
 summary{cursor:pointer;font-weight:700}
 summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ver{border-left:3px solid var(--gold);padding:2px 0 2px 16px;margin-top:20px;max-width:72ch}
+.ver h3{font-size:17px;margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.vno{font:700 22px/1.2 "Zen Kaku Gothic New",sans-serif;color:var(--gold)}
+.vdate{font-size:14px;color:var(--mute);font-weight:400}
+.vtag{font-size:12px;font-weight:700;background:var(--gold2);color:var(--ink);padding:1px 8px;border-radius:999px}
+.ver ul{margin:6px 0 0;padding-left:1.2em}
+.ver li{margin:3px 0}
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 footer a{color:var(--gold)}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.fig{min-height:440px}}
@@ -146,6 +153,7 @@ footer a{color:var(--gold)}
       <h3>製品版</h3>
       <div class="spec">本物の口座で使う版です。中身は体験版と同じで、モードは標準・ターボ・<b>ハイブリッド</b>（元手を守るターボ）から選べ、最初はハイブリッドになっています。</div>
       <div><span class="num">19,800円</span> <span class="unit">税込・買い切り・1口座</span></div>
+      <div class="spec" style="font-size:13px">いまの版 1.1（2026年12月13日）・<a href="#history" style="color:#e0b54a">アップデート履歴</a></div>
       <div class="spec">お支払いの後、24時間以内に、EAのファイル（説明書付き）と、ご入力いただいたMT5口座番号用のライセンスキーをメールでお送りします。デジタル商品のため、お届け後の返品はお受けできません。まずは無料の体験版で動きをお確かめください。</div>
       <a class="btn" id="b-buy" href="https://buy.stripe.com/9B614o9Mr7Xyemwaz87IY00" rel="noopener">購入する</a>
       <div class="spec" style="font-size:13px"><a href="tokushoho.html" style="color:#e0b54a">特定商取引法に基づく表記</a>・<a href="terms.html" style="color:#e0b54a">利用規約</a>・お問い合わせ aurum7support@gmail.com</div>
@@ -225,6 +233,29 @@ footer a{color:var(--gold)}
     <details><summary>勝率はどれくらいですか？</summary><p>テストでは3〜4割ほどです。小さな負けや建値での決済を重ね、伸びるときに大きく取る作りなので、勝率より1回あたりの平均の成績を見てください。</p></details>
     <details><summary>AIは何をしていますか？</summary><p>上の「7つのAI」のとおりです。いつ入っていつ出るかのルールは変えずに、ロットの調整、コストの見極め、答え合わせ、監視を受け持ちます。AI-4 のロット調整と AI-6 のコスト上限の調整は、本番で効き目が確かめられたときだけ働きます。</p></details>
   </div>
+</div></section>
+
+<section class="band" id="history"><div class="wrap">
+  <h2>アップデート履歴</h2>
+  <p class="lead" style="margin-top:0">新しい順です。売買のしかた（いつ入って、いつ出るか）を変えたときは、そのことと、テストでどう変わったかも書きます。</p>
+  <article class="ver">
+    <h3><span class="vno">1.1</span><span class="vdate">2026年12月13日</span><span class="vtag">製品版の発売</span></h3>
+    <ul>
+      <li>製品版の販売を始めました。本物の口座で、口座番号ごとのライセンスキーで使えます。</li>
+      <li>新しいモード「ハイブリッド（元手を守るターボ）」を足し、製品版の最初のモードにしました。設定で、標準・ターボ・「自分で」（％を自分で決める）にも切り替えられます。</li>
+      <li>出金したあとは、口座に残っている資金に合わせてロットを小さくするようにしました（出金前の資金のままで計算しないように）。</li>
+      <li>入るとき・出るときのルールは 1.00 と同じです。</li>
+    </ul>
+  </article>
+  <article class="ver">
+    <h3><span class="vno">1.00</span><span class="vdate">2026年12月13日</span><span class="vtag">体験版の公開</span></h3>
+    <ul>
+      <li>無料の体験版（標準モード・ターボモード、デモ口座専用）を公開しました。</li>
+      <li>7つのAI、伸びる相場で小さめに追加する「ブースト」、業者ごとの手数料・時間・コストの自動の見分けが入った最初の版です。</li>
+      <li>証拠金が足りないときは、見送らずにロットを小さくして入ります（国内の業者や、少ない資金の口座でも動くように）。</li>
+    </ul>
+  </article>
+  <p class="small" style="margin-top:16px">体験版は 1.00 のままです。標準・ターボの売買は製品版と同じで、ハイブリッドは製品版だけです。</p>
 </div></section>
 
 <footer class="band"><div class="wrap"><a href="tokushoho.html">特定商取引法に基づく表記</a>　<a href="terms.html">利用規約</a>　<a href="privacy.html">プライバシーポリシー</a>　お問い合わせ aurum7support@gmail.com<br>AURUM SEVEN　投資は自己責任でお願いします。<span id="gcnote" hidden>　このページは訪問の数だけを数えています（だれが見たかは記録しません）。</span></div></footer>
