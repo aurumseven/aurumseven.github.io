@@ -120,9 +120,11 @@ footer a{color:var(--gold)}
 
 /* ===== バックテストの表と図 ===== */
 .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 14px}
-.tbl.bt{min-width:520px;font-size:15px}
-.tbl.bt th{white-space:nowrap}
-.tbl.bt td{text-align:right;white-space:nowrap}
+.tbl.bt{width:auto;max-width:760px;min-width:520px;font-size:15px}
+.tbl.bt th,.tbl.bt td{white-space:nowrap}
+.tbl.bt th{text-align:right;vertical-align:bottom}
+.tbl.bt th:first-child,.tbl.bt td:first-child{text-align:left}
+.tbl.bt td{text-align:right}
 .bt-fig{margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 10px}
 .bt-fig figcaption{margin-top:8px}
 .bt-legend{list-style:none;margin:6px 4px 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
@@ -130,7 +132,6 @@ footer a{color:var(--gold)}
 .bt-legend .sw{display:inline-block;width:22px;height:4px;border-radius:2px}
 #backtest h3{margin-top:22px}
 @media(max-width:600px){
-  .tbl.bt{min-width:0;font-size:14px}
+  .tbl.bt{min-width:0;max-width:none;width:100%;font-size:14px}
   .tbl.bt th,.tbl.bt td{white-space:normal;padding:8px 6px}
-  .tbl.bt th{font-weight:700}
 }
