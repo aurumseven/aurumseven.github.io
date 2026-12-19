@@ -3,392 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>AURUM SEVEN 体験版</title>
-<meta name="description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」。7つのAIと3つのモード（標準・ターボ・ハイブリッド）。MT5のデモ口座とテスターで試せる無料体験版と、製品版（19,800円・買い切り）。">
-<meta name="aurum7-repo" content="aurumseven/aurumseven.github.io">
-<meta name="aurum7-goatcounter" content="">
-<meta name="aurum7-show-from" content="100">
+<title>AURUM SEVEN｜製品一覧</title>
+<meta name="description" content="MT5で動く自動売買EAの製品一覧。AURUM SEVEN（ゴールドの自動売買）と、AURUM SEVEN TRES（3つのチャート手法を加えた先行版）。">
+<meta name="site-repo" content="aurumseven/aurumseven.github.io">
+<meta name="site-show-from" content="100">
+<meta name="site-goatcounter" content="">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AURUM SEVEN｜ゴールドの自動売買EA">
-<meta property="og:description" content="ゴールド（XAUUSD）の自動売買EA「AURUM SEVEN」。7つのAIと3つのモード（標準・ターボ・ハイブリッド）。MT5のデモ口座とテスターで試せる無料体験版と、製品版（19,800円・買い切り）。">
+<meta property="og:title" content="AURUM SEVEN｜製品一覧">
+<meta property="og:description" content="MT5で動く自動売買EAの製品一覧。AURUM SEVEN（ゴールドの自動売買）と、AURUM SEVEN TRES（3つのチャート手法を加えた先行版）。">
 <meta property="og:url" content="https://aurumseven.github.io/">
 <meta property="og:image" content="https://aurumseven.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aurumseven.github.io/">
 <link rel="alternate" hreflang="ja" href="https://aurumseven.github.io/">
 <link rel="alternate" hreflang="en" href="https://aurumseven.github.io/en/">
-<link rel="alternate" hreflang="x-default" href="https://aurumseven.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
-<style>
-/* VOICE everyday product page, calm and exact
-   IDEA an assay sheet for a gold bar: the trade explained as a stamped specimen
-   PICTURE the trade mechanism drawn large: entry, stop to breakeven, two add-ons, trailing exit
-   COLOUR white ground, ink #1b1a16, gold #a87a12 leading, deep bronze band, red stop, green profit
-   TYPE Cinzel for the wordmark + Zen Kaku Gothic New for everything else
-   LAYOUT laptop: title left over the picture full width; phone: title, picture, downloads */
-:root{color-scheme:light dark;--bg:#ffffff;--ink:#1b1a16;--mute:#5d574b;--gold:#a87a12;--gold2:#f4e7c4;--band:#2a2112;--line:#e4dccb;--stop:#c2362b;--win:#1d7a4c;--card:#fffdf8;--bandink:#f6efe0}
-@media(prefers-color-scheme:dark){:root{--bg:#15130f;--ink:#f1ece2;--mute:#b9b0a0;--gold:#e0b54a;--gold2:#3a2f17;--band:#0c0b08;--line:#3a352b;--stop:#ff7b6e;--win:#5fd49a;--card:#1d1a14}}
-*{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-body{background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-h1{font:700 clamp(34px,5vw,52px)/1.05 "Cinzel",serif;letter-spacing:-.01em;margin:0;color:var(--gold)}
-h1 small{display:block;font:700 clamp(20px,2.4vw,26px)/1.3 "Zen Kaku Gothic New",sans-serif;color:var(--ink);letter-spacing:0;margin-top:10px}
-h2{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 14px}
-h3{font-size:18px;margin:0 0 6px}
-p{margin:0 0 10px;max-width:68ch}
-.lead{font-size:17px;color:var(--mute);max-width:56ch;margin-top:12px}
-.top{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "b" "c"}
-.ta{grid-area:a}.tb{grid-area:b}.tc{grid-area:c}
-@media(min-width:900px){.top{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"a b" "c b";column-gap:40px;align-items:start}}
-.fig{position:relative;min-height:330px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.cap{font-size:13px;color:var(--mute);margin-top:6px}
-.pts{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-.pts li{padding-left:18px;position:relative}
-.pts li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
-.dl{background:var(--band);color:var(--bandink)}
-.dl h2{color:var(--bandink)}
-.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.card{background:color-mix(in srgb,var(--band) 82%,#fff 18%);border:1px solid color-mix(in srgb,#e0b54a 45%,transparent);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.card h3{color:#e0b54a;font-size:20px}
-.card .spec{font-size:15px;color:#ddd2bb}
-.card .num{font:700 clamp(26px,3vw,34px)/1 "Zen Kaku Gothic New",sans-serif;color:#fff;white-space:nowrap}
-.card .unit{font-size:14px;color:#ddd2bb}
-.card button{margin-top:auto;font:700 16px "Zen Kaku Gothic New",sans-serif;padding:12px 16px;min-height:44px;border-radius:4px;border:0;background:#e0b54a;color:#1b1406;cursor:pointer}
-.card button:disabled{background:#6f6350;color:#e9e0cf;cursor:default}
-.card button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.card .btn{margin-top:auto;display:block;text-align:center;text-decoration:none;font:700 16px "Zen Kaku Gothic New",sans-serif;padding:12px 16px;min-height:44px;border-radius:4px;background:#e0b54a;color:#1b1406}
-.card .btn[aria-disabled=true]{background:#6f6350;color:#e9e0cf;cursor:default}
-.card .btn:hover{background:#ecc461}.card .btn[aria-disabled=true]:hover{background:#6f6350}
-.card .btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.count{font-size:14px;color:#ddd2bb;font-variant-numeric:tabular-nums}
-.count b{color:#fff;font-size:17px}
-.stats{margin-top:14px;font-size:15px;color:#f3e3b6}
-.stats b{font-size:18px;color:#fff;font-variant-numeric:tabular-nums}
-.msg{min-height:1.5em;font-size:14px;color:#f3e3b6}
-.ai{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:18px}
-@media(min-width:600px){.ai{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:900px){.ai{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.aic{border:1px solid var(--line);border-radius:6px;padding:16px 18px;background:var(--card)}
-.aic .no{font:700 14px "Zen Kaku Gothic New",sans-serif;color:var(--gold);letter-spacing:.04em}
-.aic h3{margin:4px 0 6px}
-.aic p{margin:0;font-size:15px;color:var(--mute);max-width:none}
-.aic.guard{margin-top:14px;background:var(--gold2);border-color:transparent;display:grid;gap:4px 24px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.aic.guard{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center}}
-.aic.guard p{color:var(--ink)}
-.note{font-size:14px;color:#ddd2bb;margin-top:14px;max-width:80ch}
-.two{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-ol.steps{margin:0;padding-left:1.4em;display:grid;gap:8px}
-code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;background:var(--gold2);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:700}
-td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
-.small{font-size:13px;color:var(--mute)}
-.risk{border-left:4px solid var(--stop);padding:4px 0 4px 16px}
-details{border-bottom:1px solid var(--line);padding:12px 0}
-summary{cursor:pointer;font-weight:700}
-summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.ver{border-left:3px solid var(--gold);padding:2px 0 2px 16px;margin-top:20px;max-width:72ch}
-.ver h3{font-size:17px;margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
-.vno{font:700 22px/1.2 "Zen Kaku Gothic New",sans-serif;color:var(--gold)}
-.vdate{font-size:14px;color:var(--mute);font-weight:400}
-.vtag{font-size:12px;font-weight:700;background:var(--gold2);color:var(--ink);padding:1px 8px;border-radius:999px}
-.ver ul{margin:6px 0 0;padding-left:1.2em}
-.ver li{margin:3px 0}
-.langbar{display:flex;justify-content:flex-end;align-items:center;gap:2px;padding:8px max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px));font-size:14px;max-width:calc(1240px + 10vw);margin:0 auto}
-.langbar a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;color:var(--mute);text-decoration:none}
-.langbar a:hover{color:var(--ink)}
-.langbar a[aria-current=page]{color:var(--ink);font-weight:700;background:var(--gold2)}
-.langbar a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.langbar span{color:var(--line)}
-footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-footer a{color:var(--gold)}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.fig{min-height:440px}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<nav class="langbar" aria-label="言語 / Language"><a href="./" lang="ja" hreflang="ja" aria-current="page">日本語</a><span aria-hidden="true">/</span><a href="en/" lang="en" hreflang="en">English</a></nav>
-
-<section class="band"><div class="wrap top">
-  <div class="ta">
-    <h1>AURUM SEVEN<small>ゴールドの自動売買EA 無料体験版</small></h1>
-    <p class="lead">MT5で、ゴールド（XAUUSD）の1分足を見て動く自動売買です。強いトレンドの押し目と、勢いの出始めだけで入り、損切りは毎回かならず置きます。</p>
-  </div>
-  <div class="tc">
-    <ul class="pts">
-      <li>相場の状態を見分けて、合う形のときだけ入る</li>
-      <li>スプレッドと手数料が値動きに対して重いときは入らない</li>
-      <li>伸びる相場では「ブースト」で小さめに追加し、利益を追いかける</li>
-      <li>7つのAIが、相場の読み取りから学習・監視までを受け持つ</li>
-    </ul>
-  </div>
-  <div class="tb">
-    <div class="fig" id="fig" role="img" aria-label="押し目で買い、含み益1Rで損切りを建値へ、2Rと3Rでブースト（追加）、最後は利益を追いかける損切りで決済するしくみの図"></div>
-    <p class="cap">しくみの図です（実際の値動きではありません）。R＝最初の損切りまでの幅。</p>
-  </div>
-</div></section>
-
-<section class="band dl" id="download"><div class="wrap">
-  <h2>体験版と製品版</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>体験版・標準モード</h3>
-      <div class="spec">1回のリスク　押し目 1%・勢いの出始め 2%</div>
-      <div><span class="num">約12〜22%</span> <span class="unit">テストでの最大の下落</span></div>
-      <div class="spec">デモ口座専用・期限なし・マジック 77701</div>
-      <a class="btn" id="b-std" data-asset="AURUM_SEVEN_Trial_Standard.zip" href="#download" aria-disabled="true">準備中</a>
-      <div class="count" id="c-std" hidden></div>
-      <div class="msg" id="m-std" role="status"></div>
-    </div>
-    <div class="card">
-      <h3>体験版・ターボモード</h3>
-      <div class="spec">1回のリスク　押し目 2%・勢いの出始め 4%（標準の2倍。増え方も下がり方も大きい）</div>
-      <div><span class="num">約24〜40%</span> <span class="unit">テストでの最大の下落</span></div>
-      <div class="spec">デモ口座専用・期限なし・マジック 77702</div>
-      <a class="btn" id="b-agr" data-asset="AURUM_SEVEN_Trial_Turbo.zip" href="#download" aria-disabled="true">準備中</a>
-      <div class="count" id="c-agr" hidden></div>
-      <div class="msg" id="m-agr" role="status"></div>
-    </div>
-    <div class="card">
-      <h3>製品版</h3>
-      <div class="spec">本物の口座で使う版です。中身は体験版と同じで、モードは標準・ターボ・<b>ハイブリッド</b>（元手を守るターボ）から選べ、最初はハイブリッドになっています。</div>
-      <div><span class="num">19,800円</span> <span class="unit">税込・買い切り・1口座</span></div>
-      <div class="spec" style="font-size:13px">いまの版 1.3（2026年12月16日）・<a href="#history" style="color:#e0b54a">アップデート履歴</a></div>
-      <div class="spec">お支払いの後、24時間以内に、EAのファイル（説明書付き）と、ご入力いただいたMT5口座番号用のライセンスキーをメールでお送りします。デジタル商品のため、お届け後の返品はお受けできません。まずは無料の体験版で動きをお確かめください。</div>
-      <a class="btn" id="b-buy" href="https://buy.stripe.com/9B614o9Mr7Xyemwaz87IY00" rel="noopener">購入する</a>
-      <div class="spec" style="font-size:13px">クレジットカードをお持ちでない方、現金でのお支払いなど、ほかの方法をご希望の方も、お気軽にご相談ください。</div>
-      <div class="spec" style="font-size:13px"><a href="tokushoho.html" style="color:#e0b54a">特定商取引法に基づく表記</a>・<a href="terms.html" style="color:#e0b54a">利用規約</a>・お問い合わせ aurum7support@gmail.com</div>
-    </div>
-  </div>
-  <p class="stats" id="stats" hidden></p>
-  <p class="note">体験版は、テスターとデモ口座では製品版と同じように動き、本物の口座では起動しません。2つを比べるなら、デモ口座を2つ用意して1つずつ付けると、増え方と下がり方の違いがよくわかります。</p>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <h2>7つのAI</h2>
-  <p class="lead" style="margin-top:0">AURUM SEVEN の「SEVEN」は、7つのAI（自動で判断・学習する仕組み）のことです。いつ入っていつ出るかのルールは検証した形のまま変えず、その上で、読み取り・学習・監視を受け持ちます。攻めの6つと、守りの1つです。</p>
-  <div class="ai">
-    <div class="aic"><span class="no">AI-1</span><h3>相場を読む</h3><p>強トレンド・トレンド・移行・レンジの4つの状態を見分けて、合う形のときだけ入ります。</p></div>
-    <div class="aic"><span class="no">AI-2</span><h3>成績から学ぶ</h3><p>型ごとの最近の成績から、ロットを0.25〜1.5倍に調整します。</p></div>
-    <div class="aic"><span class="no">AI-3</span><h3>業者と約定を学ぶ</h3><p>業者を見分け、手数料とサーバー時間を約定から覚えます。滑りが大きいときはロットを抑えます。</p></div>
-    <div class="aic"><span class="no">AI-4</span><h3>予測する</h3><p>取引の結果から学ぶ予測です。本番で効き目が確かめられたときだけ、ロットの調整に使います。</p></div>
-    <div class="aic"><span class="no">AI-5</span><h3>答え合わせ</h3><p>見送った合図が「入っていたらどうだったか」を記録して、見送りの条件が正しいかを確かめ続けます。</p></div>
-    <div class="aic"><span class="no">AI-6</span><h3>コストを学ぶ</h3><p>AI-5 の答え合わせから、口座ごとにコストの上限を調整します。確かめてから一段ずつ動かします。</p></div>
-  </div>
-  <div class="aic guard"><div><span class="no">AI-7</span><h3>監視（守り）</h3></div><p>成績・急変・スプレッド・1日と1週間の損失・資金の下落を見張り、危ないときは新規を止めたり、ロットを小さくしたりします。週末はポジションを持ち越しません。</p></div>
-  <p class="small" style="margin-top:12px">データから学ぶもの（AI-2・3・4・6）と、決まった計算で判断・記録・監視するもの（AI-1・5・7）があります。</p>
-</div></section>
-
-<section class="band"><div class="wrap two">
-  <div>
-    <h2>MT5への入れ方</h2>
-    <ol class="steps">
-      <li>保存したZIPを開き、中の <code>.ex5</code> を取り出します。</li>
-      <li>パソコンのMT5で「ファイル」→「データフォルダを開く」→ <code>MQL5\Experts</code> に置きます。</li>
-      <li>ナビゲーターで「エキスパートアドバイザ」を右クリックして「更新」します。</li>
-      <li>ゴールド（XAUUSD、業者によって GOLD# など）の <b>1分足</b> のチャートに付けます。</li>
-      <li>ツールバーの「アルゴリズム取引」をオンにします。チャートの左上に状態が表示されれば動いています。</li>
-      <li>スマホに通知を受けたいときは、「ツール」→「オプション」→「通知」で MetaQuotes ID を入れます。</li>
-    </ol>
-    <p class="small" style="margin-top:12px">MT5が動いている間だけ取引します。パソコンを切る方はVPS（24時間動くサーバー）をお使いください。スマホのMT5アプリではEAは動きません。</p>
-  </div>
-  <div>
-    <h2>試し方</h2>
-    <h3>過去で試す（ストラテジーテスター）</h3>
-    <p>銘柄はゴールド、時間足は1分足、モデルは「リアルティックに基づいたすべてのティック」にして、期間を選んで回します。体験版でもテスターでは自由に使えます。</p>
-    <h3>今の相場で試す（デモ口座）</h3>
-    <p>デモ口座のチャートに付けて、そのまま動かします。決済ごとの記録は共通フォルダの <code>AURUM7_STD_Trades.csv</code>（ターボは <code>AURUM7_TURBO_Trades.csv</code>）に残ります。</p>
-    <h3>設定</h3>
-    <p>既定のままで動きます。見える設定は30ほどで、ログの量（少なめ・ふつう・詳しい）も選べます。</p>
+<nav class="langbar" aria-label="言語 / Language"><a href="./" lang="ja" hreflang="ja" aria-current="page">日本語</a><span aria-hidden="true">/</span><a href="en/" lang="en" hreflang="en" >English</a></nav><section class="band"><div class="wrap">
+  <h1>AURUM SEVEN<small>製品一覧</small></h1>
+  <p class="lead">MT5で動く自動売買EAの製品一覧です。見たい製品を選んでください。</p>
+  <div class="pgrid" style="margin-top:28px">
+    <article class="pcard">
+      <span class="tag">販売中（無料の体験版あり）</span>
+      <h3>AURUM SEVEN</h3>
+      <p>ゴールド（XAUUSD）の1分足で動く自動売買。7つのAIと3つのモード（標準・ターボ・ハイブリッド）。無料の体験版は、デモ口座専用です。</p>
+      <div class="price">19,800円<small>税込・買い切り・1口座</small></div>
+      <a class="more" href="aurum-seven/">詳しく見る →</a>
+    </article>
+    <article class="pcard">
+      <span class="tag">先行版（フォワードテスト中）</span>
+      <h3>AURUM SEVEN TRES</h3>
+      <p>AURUM SEVEN に、3つのチャート手法（金のスクイーズ・ドル円の一目・ドル円のアジアの値幅）を加えた、1つのEA。</p>
+      <div class="price">1,980円<small>税込・先行版（期間付き）</small></div>
+      <a class="more" href="seven-tres/">詳しく見る →</a>
+    </article>
   </div>
 </div></section>
-
-<section class="band"><div class="wrap">
-  <h2>標準モードとターボモードの違い</h2>
-  <div class="scroll"><table>
-    <thead><tr><th>くらべること</th><th>標準モード</th><th>ターボモード</th></tr></thead>
-    <tbody>
-      <tr><td>1回のリスク（資金に対して）</td><td class="n">押し目 1%・勢い 2%</td><td class="n">押し目 2%・勢い 4%</td></tr>
-      <tr><td>最大の下落（2020〜24年）</td><td class="n">約12%</td><td class="n">約24%</td></tr>
-      <tr><td>最大の下落（2025〜26年）</td><td class="n">約22%</td><td class="n">約40%</td></tr>
-      <tr><td>1回の最悪の負け</td><td class="n">約2%</td><td class="n">約4〜5%</td></tr>
-      <tr><td>2020〜24年の資金の増え方</td><td class="n">約2.2倍</td><td class="n">約4.3倍</td></tr>
-    </tbody>
-  </table></div>
-  <p class="small" style="margin-top:8px">ゴールドの過去のテストの取引記録から、ロットの上限などを入れずに計算したおおよその値です。将来の成績を約束するものではありません。国内の業者（金は約20倍）では、ロットが証拠金の範囲までになるため、標準モードとターボモードの差は小さくなります。</p>
-</div></section>
-
-<section class="band"><div class="wrap two">
-  <div class="risk">
-    <h2>リスクについて</h2>
-    <p>自動売買でも、資金が減ることがあります。テストでは、ターボモードで最大30〜40%の下落がありました。これより大きな下落が起きることもあります。</p>
-    <p>本物の口座では、滑りやスプレッドの広がりで、テストより成績が悪くなりやすいです。業者ごとにコストも違います。</p>
-    <p>過去のテストやデモの成績は、将来の利益を約束するものではありません。このEAは売買の道具で、投資の助言ではありません。使うかどうか、どれだけの資金で使うかは、ご自身で判断してください。</p>
-  </div>
-  <div>
-    <h2>よくある質問</h2>
-    <details><summary>ハイブリッドとは何ですか？</summary><p>製品版だけのモードで、「元手を守るターボ」です。元手を割っているあいだは標準と同じリスクで、利益が増えるほどターボに近づきます。Vantage のテスト（2020〜2026年・100万円）では、元手からの最大の減りは標準と同じ約6%でしたが、利益が増えたあとの最高値からの下落はターボ並み（約3割）でした。製品版は最初ハイブリッドになっていて、設定でいつでも標準・ターボに切り替えられます。国内の業者（約20倍）では標準との差が小さく、テストでは標準が少し良かったので、国内なら標準もおすすめです。</p></details>
-    <details><summary>本物の口座で使えますか？</summary><p>体験版はデモ口座専用です。本物の口座では、製品版とライセンスキーが必要です。</p></details>
-    <details><summary>どの業者で使えますか？</summary><p>Vantage と XM で検証しています。OANDA はスプレッドが広いため、入る回数が少なくなります。そのほかの業者でも、手数料・時間・コストを自動で測って合わせます。マイクロ口座（金の1ロットが小さい口座）でも、ロットを自動で合わせます（1.3から）。両建てできる口座がおすすめです。</p></details>
-    <details><summary>どれくらいの頻度で取引しますか？</summary><p>相場によって大きく変わります。トレンドが強い年は週に数回から毎日、静かな年は月に数回のこともあります。日本時間の9〜16時は新しく入りません。</p></details>
-    <details><summary>勝率はどれくらいですか？</summary><p>テストでは3〜4割ほどです。小さな負けや建値での決済を重ね、伸びるときに大きく取る作りなので、勝率より1回あたりの平均の成績を見てください。</p></details>
-    <details><summary>AIは何をしていますか？</summary><p>上の「7つのAI」のとおりです。いつ入っていつ出るかのルールは変えずに、ロットの調整、コストの見極め、答え合わせ、監視を受け持ちます。AI-4 のロット調整と AI-6 のコスト上限の調整は、本番で効き目が確かめられたときだけ働きます。</p></details>
-  </div>
-</div></section>
-
-<section class="band" id="history"><div class="wrap">
-  <h2>アップデート履歴</h2>
-  <p class="lead" style="margin-top:0">新しい順です。売買のしかた（いつ入って、いつ出るか）を変えたときは、そのことと、テストでどう変わったかも書きます。</p>
-  <article class="ver">
-    <h3><span class="vno">1.3</span><span class="vdate">2026年12月16日</span><span class="vtag">入金・出金とマイクロ口座</span></h3>
-    <ul>
-      <li>入金・出金に合わせて「このEAの資金」を自動で直すようにしました。入金は元手に足し、出金は増えた利益から先に引きます。出金を損失や下落と取り違えて、新規を止めることもありません。これまでは入金を数えなかったため、資金を足してもロットが大きくなりませんでした。</li>
-      <li>マイクロ口座など、金の1ロットが100オンスでない口座でも、ロットの上限を自動で合わせるようにしました。これまでは、1ロットが小さい口座だと、ロットが小さくなりすぎることがありました。</li>
-      <li>設定に「資金」の欄を足しました（入金・出金に合わせる／資金の数え直し）。1.2 を使っていたあいだに入金した方は、入れ替えるときに「資金の数え直し」をオンにしてください。</li>
-      <li>売買のしかたは 1.2 と同じです（テスト 2020〜2026年で、すべての約定が1円まで同じことを確かめました）。</li>
-      <li>無料の体験版も 1.3 にしました。</li>
-    </ul>
-  </article>
-  <article class="ver">
-    <h3><span class="vno">1.2</span><span class="vdate">2026年12月15日</span><span class="vtag">損失上限の直し</span></h3>
-    <ul>
-      <li>1日・1週間の損失の上限に一度達したら、その日（その週）は新しく入らないようにしました。これまでは、持っているポジションの含み損が戻ると、その日のうちに再開することがありました。説明どおりの動きに直したものです。</li>
-      <li>「利益の追いかけを始めました」の通知は、損切りが実際に動いたときだけ届くようにしました。追いかけの線がまだ遠いときは「損切りはそのまま」と1回だけ知らせます。</li>
-      <li>売買のしかたは 1.1 と同じです（テスト 2020〜2026年で、損益・取引数とも1円まで同じことを確かめました）。</li>
-      <li>無料の体験版も 1.2 にしました（標準・ターボ。中身の直しは製品版と同じ）。</li>
-    </ul>
-  </article>
-  <article class="ver">
-    <h3><span class="vno">1.1</span><span class="vdate">2026年12月13日</span><span class="vtag">製品版の発売</span></h3>
-    <ul>
-      <li>製品版の販売を始めました。本物の口座で、口座番号ごとのライセンスキーで使えます。</li>
-      <li>新しいモード「ハイブリッド（元手を守るターボ）」を足し、製品版の最初のモードにしました。設定で、標準・ターボ・「自分で」（％を自分で決める）にも切り替えられます。</li>
-      <li>出金したあとは、口座に残っている資金に合わせてロットを小さくするようにしました（出金前の資金のままで計算しないように）。</li>
-      <li>入るとき・出るときのルールは 1.00 と同じです。</li>
-    </ul>
-  </article>
-  <article class="ver">
-    <h3><span class="vno">1.00</span><span class="vdate">2026年12月13日</span><span class="vtag">体験版の公開</span></h3>
-    <ul>
-      <li>無料の体験版（標準モード・ターボモード、デモ口座専用）を公開しました。</li>
-      <li>7つのAI、伸びる相場で小さめに追加する「ブースト」、業者ごとの手数料・時間・コストの自動の見分けが入った最初の版です。</li>
-      <li>証拠金が足りないときは、見送らずにロットを小さくして入ります（国内の業者や、少ない資金の口座でも動くように）。</li>
-    </ul>
-  </article>
-  <p class="small" style="margin-top:16px">体験版も 1.3 です。標準・ターボの売買は製品版と同じで、ハイブリッドは製品版だけです。</p>
-</div></section>
-
-<footer class="band"><div class="wrap"><a href="tokushoho.html">特定商取引法に基づく表記</a>　<a href="terms.html">利用規約</a>　<a href="privacy.html">プライバシーポリシー</a>　お問い合わせ aurum7support@gmail.com<br>AURUM SEVEN　投資は自己責任でお願いします。<span id="gcnote" hidden>　このページは訪問の数だけを数えています（だれが見たかは記録しません）。</span></div></footer>
-
-<script>
-{
-const meta = n => { const m = document.querySelector('meta[name="' + n + '"]'); const v = m ? m.content.trim() : ""; return v.indexOf("%" + "%") === 0 ? "" : v; };
-let repo = meta("aurum7-repo");
-if (!repo && location.hostname.endsWith(".github.io")) {
-  const owner = location.hostname.split(".")[0], seg = location.pathname.split("/").filter(Boolean)[0];
-  repo = owner + "/" + (seg && !seg.includes(".") ? seg : location.hostname);
-}
-const showFrom = parseInt(meta("aurum7-show-from") || "100", 10), always = location.hash === "#stats";
-const num = n => n.toLocaleString("ja-JP");
-const keys = ["std", "agr"], btn = k => document.getElementById("b-" + k);
-const setReady = (k, ok) => {
-  const b = btn(k);
-  if (ok) { b.href = "https://github.com/" + repo + "/releases/latest/download/" + b.dataset.asset; b.removeAttribute("aria-disabled"); b.textContent = "ZIPで保存"; }
-  else { b.href = "#download"; b.setAttribute("aria-disabled", "true"); b.textContent = "準備中"; }
-};
-for (const k of keys) {
-  btn(k).addEventListener("click", e => {
-    const m = document.getElementById("m-" + k);
-    if (btn(k).getAttribute("aria-disabled") === "true") { e.preventDefault(); m.textContent = "もうすぐ置きます。少しお待ちください。"; }
-    else m.textContent = "保存が始まります。ZIPを開いて、中の .ex5 を取り出してください。";
-  });
-}
-const stats = { dl: null, visits: null };
-const showStats = () => {
-  const el = document.getElementById("stats"), parts = [];
-  const total = stats.dl ? stats.dl.std + stats.dl.agr : 0;
-  if (stats.dl && (always || total >= showFrom)) {
-    for (const k of keys) { const c = document.getElementById("c-" + k); c.textContent = ""; const b = document.createElement("b"); b.textContent = num(stats.dl[k]); c.append("これまでに ", b, " 回保存されました"); c.hidden = false; }
-    parts.push(["保存 ", total, " 回"]);
-  }
-  if (stats.visits !== null && (always || stats.visits >= showFrom)) parts.push(["ページの訪問 ", stats.visits, " 回"]);
-  el.textContent = "";
-  parts.forEach((p, i) => { if (i) el.append("　・　"); const b = document.createElement("b"); b.textContent = num(p[1]); el.append(p[0], b, p[2]); });
-  el.hidden = !parts.length;
-};
-if (repo && /^[\w.-]+\/[\w.-]+$/.test(repo)) {
-  keys.forEach(k => setReady(k, true));
-  fetch("https://api.github.com/repos/" + repo + "/releases?per_page=100", { headers: { Accept: "application/vnd.github+json" } })
-    .then(r => r.ok ? r.json() : Promise.reject(r.status))
-    .then(list => {
-      const found = { std: false, agr: false }, dl = { std: 0, agr: 0 };
-      for (const rel of list) { if (rel.draft) continue; for (const as of rel.assets || []) for (const k of keys) if (as.name === btn(k).dataset.asset) { found[k] = true; dl[k] += as.download_count || 0; } }
-      const latest = list.find(r => !r.draft && !r.prerelease);
-      for (const k of keys) setReady(k, !!latest && (latest.assets || []).some(as => as.name === btn(k).dataset.asset));
-      stats.dl = dl; showStats();
-    })
-    .catch(() => {});
-}
-const gc = meta("aurum7-goatcounter");
-if (/^[a-z0-9-]+$/.test(gc)) {
-  const sc = document.createElement("script");
-  sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = "https://" + gc + ".goatcounter.com/count";
-  document.body.append(sc);
-  document.getElementById("gcnote").hidden = false;
-  fetch("https://" + gc + ".goatcounter.com/counter/TOTAL.json")
-    .then(r => r.ok ? r.json() : Promise.reject(r.status))
-    .then(j => { const v = parseInt(String(j.count).replace(/[^0-9]/g, ""), 10); if (!isNaN(v)) { stats.visits = v; showStats(); } })
-    .catch(() => {});
-}
-const s = document.getElementById("fig");
-const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const P = [[0,-2.4],[7,-1.3],[13,-0.3],[19,0.9],[24,0.4],[29,-0.45],[33,0],[38,0.8],[42,1.25],[46,0.95],[52,2.05],[56,1.75],[61,3.05],[66,3.9],[70,3.45],[75,4.7],[80,5.5],[84,5.05],[88,5.85],[91,5.0],[94,4.35],[100,3.7]];
-const draw = () => {
-  const W = s.clientWidth, H = s.clientHeight, narrow = W < 520;
-  const L = narrow ? 12 : 22, R = narrow ? 38 : 48, T = 26, B = 34;
-  const lo = -2.8, hi = 6.6, x = v => L + v / 100 * (W - L - R), y = v => T + (hi - v) / (hi - lo) * (H - T - B);
-  const path = P.map((p, i) => (i ? "L" : "M") + x(p[0]).toFixed(1) + " " + y(p[1]).toFixed(1)).join(" ");
-  // 損切りの線: 最初 −1R → +1R で建値 → +2R から 最高値 − 1.5R を追いかける
-  let stop = [], peak = 0;
-  for (let t = 33; t <= 94; t++) {
-    let v = 0; for (let i = 1; i < P.length; i++) if (t <= P[i][0]) { const a = P[i - 1], b = P[i]; v = a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]); break; }
-    peak = Math.max(peak, v);
-    let sl = -1; if (peak >= 1) sl = 0.05; if (peak >= 2) sl = Math.max(0.05, peak - 1.5);
-    stop.push([t, sl]);
-  }
-  const sp = stop.map((p, i) => (i ? "L" : "M") + x(p[0]).toFixed(1) + " " + y(p[1]).toFixed(1)).join(" ");
-  const gold = css("--gold"), ink = css("--ink"), mute = css("--mute"), red = css("--stop"), grn = css("--win"), bg = css("--card");
-  const dot = (t, v, c, lab, dx, dy, anchor) => `<circle cx="${x(t)}" cy="${y(v)}" r="6" fill="${c}" stroke="${bg}" stroke-width="2"/>` +
-    `<text x="${x(t) + dx}" y="${y(v) + dy}" fill="${ink}" font-size="${narrow ? 12 : 14}" text-anchor="${anchor || "start"}">${lab}</text>`;
-  const lv = [-1, 0, 1, 2, 3, 4, 5, 6].map(v => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="${css("--line")}" stroke-width="1"/>` +
-    `<text x="${W - 6}" y="${y(v) + 4}" fill="${mute}" font-size="12" text-anchor="end">${v > 0 ? "+" : ""}${v}R</text>`).join("");
-  s.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit"><style>text{paint-order:stroke;stroke:${bg};stroke-width:4px}</style>${lv}
-    <line x1="${x(33)}" x2="${x(42)}" y1="${y(-1)}" y2="${y(-1)}" stroke="${red}" stroke-width="2" stroke-dasharray="5 4"/>
-    <path d="${sp}" fill="none" stroke="${red}" stroke-width="2" stroke-dasharray="5 4" opacity=".85"/>
-    <path d="${path}" fill="none" stroke="${gold}" stroke-width="${narrow ? 3 : 4}" stroke-linejoin="round" stroke-linecap="round"/>
-        ${dot(33, 0, gold, "押し目で買い", 8, 20, "start")}
-    <text x="${x(37)}" y="${y(-1) + 18}" fill="${red}" font-size="${narrow ? 12 : 14}">損切り −1R</text>
-    ${dot(42, 1.25, ink, narrow ? "+1Rで建値へ" : "+1Rで損切りを建値へ", -8, -14, "end")}
-    ${dot(52, 2.05, grn, "ブースト①", -8, -14, "end")}
-    ${dot(61, 3.05, grn, "ブースト②", -8, -14, "end")}
-    ${narrow ? `<text x="${x(99)}" y="${y(1.75)}" fill="${red}" font-size="12" text-anchor="end">利益を追いかける</text><text x="${x(99)}" y="${y(1.75) + 16}" fill="${red}" font-size="12" text-anchor="end">損切り</text>` : `<text x="${x(93)}" y="${y(2.1)}" fill="${red}" font-size="14" text-anchor="end">利益を追いかける損切り</text>`}
-    ${dot(94, 4.35, red, "", 0, 0)}
-    ${narrow ? `<text x="${x(99)}" y="${y(3.1)}" fill="${ink}" font-size="12" text-anchor="end">ここで決済</text><text x="${x(99)}" y="${y(3.1) + 16}" fill="${ink}" font-size="12" text-anchor="end">+4.4R</text>` : `<text x="${x(99)}" y="${y(3.0)}" fill="${ink}" font-size="14" text-anchor="end">ここで決済 +4.4R</text>`}
-  </svg>`;
-};
-const ro = new ResizeObserver(draw); ro.observe(s);
-}
-</script>
+<footer class="band"><div class="wrap"><a href="legal/tokushoho.html">特定商取引法に基づく表記</a>　<a href="legal/terms.html">利用規約</a>　<a href="legal/privacy.html">プライバシーポリシー</a>　お問い合わせ aurum7support@gmail.com<br>AURUM SEVEN　投資は自己責任でお願いします。<span id="gcnote" hidden>　このページは訪問の数だけを数えています（だれが見たかは記録しません）。</span></div></footer>
+<script src="assets/downloads.js"></script>
 </body>
 </html>
