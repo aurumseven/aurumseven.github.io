@@ -135,3 +135,12 @@ footer a{color:var(--gold)}
   .tbl.bt{min-width:0;max-width:none;width:100%;font-size:14px}
   .tbl.bt th,.tbl.bt td{white-space:normal;padding:8px 6px}
 }
+
+/* ===== よくある質問（開閉の項目） ===== */
+.faqg{margin:26px 0 8px;font-size:18px}
+details.faqi{border-bottom:1px solid var(--line);padding:12px 0}
+details.faqi summary{cursor:pointer;font-weight:700;list-style:none;padding-right:28px;position:relative}
+details.faqi summary::-webkit-details-marker{display:none}
+details.faqi summary::after{content:"+";position:absolute;right:4px;top:-2px;font-size:20px;color:var(--gold)}
+details.faqi[open] summary::after{content:"−"}
+details.faqi p{margin:10px 0 0}
