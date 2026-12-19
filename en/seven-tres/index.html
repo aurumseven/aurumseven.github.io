@@ -80,13 +80,8 @@
   </div>
   <div>
     <h2>Test results</h2>
-    <table class="tbl">
-      <tr><th>Setting</th><th>Final balance</th><th>Largest drawdown</th><th>Losing years</th></tr>
-      <tr><td>AURUM SEVEN only</td><td>about 52×</td><td>about 20%</td><td>3</td></tr>
-      <tr><td>Standard</td><td>about 269×</td><td>about 20%</td><td>0</td></tr>
-      <tr><td>Gentle</td><td>about 133×</td><td>about 18%</td><td>0</td></tr>
-    </table>
-    <p class="small">Strategy tester, January 2020 to December 2026, starting with JPY 1,000,000. Past results do not guarantee future results. Forward testing on a demo account only started in December 2026.</p>
+    <p>The results table and the year-by-year view are in “Backtest data” below.</p>
+    <p class="small"><a href="#backtest">Go to backtest data</a></p>
   </div>
 </div></section>
 
@@ -105,6 +100,19 @@
     <p>Start on a demo account. Attach one EA to a gold (XAUUSD) 1-minute chart. USD/JPY is picked up automatically.</p>
     <p>When it starts, the Experts tab shows a license-key check line. On demo accounts and the strategy tester, the pre-release works with no time limit.</p>
   </div>
+</div></section>
+
+<section class="band" id="backtest"><div class="wrap">
+  <h2>Backtest data (January 2020 – December 2026)</h2>
+  <p class="lead" style="margin-top:0">Results from the strategy tester, starting with JPY 1,000,000. AURUM SEVEN alone is shown for comparison. Past results do not guarantee future results.</p>
+  <h3>Test conditions</h3>
+  <table class="tbl"><tr><th>Reference broker</th><td>Vantage (Vantage Trading Ltd, MT5, symbols XAUUSD+, USDJPY+)</td></tr><tr><th>Timeframe</th><td>M1 (1-minute bars). Some methods use 1-hour signals</td></tr><tr><th>Ticks</th><td>Real ticks. Tester history quality: 40% (a separate 99% run ended only about 5% higher)</td></tr><tr><th>Margin info</th><td>Initial deposit JPY 1,000,000, leverage 1:200. Test margin level 333–366%</td></tr><tr><th>Period</th><td>1 Jan 2020 – 19 Dec 2026</td></tr><tr><th>Settings</th><td>Pre-release 1.03. AI-4 in trainee mode, no automatic cost-cap tuning</td></tr></table>
+  <h3>Comparing the results</h3>
+  <div class="tblwrap"><table class="tbl bt"><tr><th></th><th>SEVEN TRES Standard</th><th>SEVEN TRES Gentle</th><th>AURUM SEVEN (Standard)</th></tr><tr><th>Net profit</th><td>+JPY 269.5M</td><td>+JPY 133.9M</td><td>+JPY 51.4M</td></tr><tr><th>Profit factor</th><td>1.51</td><td>1.57</td><td>2.06</td></tr><tr><th>Trades</th><td>4,535</td><td>4,542</td><td>1,186</td></tr><tr><th>Largest drawdown (balance, relative)</th><td>20%</td><td>18%</td><td>20%</td></tr><tr><th>Largest drawdown (margin, relative)</th><td>22%</td><td>22%</td><td>24%</td></tr><tr><th>Losing years</th><td>0</td><td>0</td><td>3</td></tr></table></div>
+  <h3>Year-end balance</h3>
+  <div class="tblwrap"><table class="tbl bt"><tr><th>Year-end</th><th>SEVEN TRES Standard</th><th>SEVEN TRES Gentle</th><th>AURUM SEVEN (Standard)</th></tr><tr><th>2020</th><td>248万円</td><td>161万円</td><td>104万円</td></tr><tr><th>2021</th><td>346万円</td><td>190万円</td><td>100万円</td></tr><tr><th>2022</th><td>806万円</td><td>289万円</td><td>97万円</td></tr><tr><th>2023</th><td>935万円</td><td>314万円</td><td>97万円</td></tr><tr><th>2024</th><td>2,610万円</td><td>807万円</td><td>193万円</td></tr><tr><th>2025</th><td>7,581万円</td><td>2,496万円</td><td>458万円</td></tr><tr><th>2026</th><td>2.70億円</td><td>1.35億円</td><td>5,238万円</td></tr></table></div>
+  <h3>Balance over time</h3>
+  <figure class="bt-fig"><svg viewBox="0 0 440 280" role="img" aria-label="Year-end balance (log scale)" style="width:100%;max-width:560px;height:auto;display:block;margin:0 auto;font-family:inherit"><line x1="62" x2="428" y1="246.0" y2="246.0" stroke="var(--line)" stroke-width="1"/><text x="54" y="250.0" fill="var(--mute)" font-size="14" text-anchor="end">1M</text><line x1="62" x2="428" y1="168.7" y2="168.7" stroke="var(--line)" stroke-width="1"/><text x="54" y="172.7" fill="var(--mute)" font-size="14" text-anchor="end">10M</text><line x1="62" x2="428" y1="91.3" y2="91.3" stroke="var(--line)" stroke-width="1"/><text x="54" y="95.3" fill="var(--mute)" font-size="14" text-anchor="end">100M</text><line x1="62" x2="428" y1="14.0" y2="14.0" stroke="var(--line)" stroke-width="1"/><text x="54" y="18.0" fill="var(--mute)" font-size="14" text-anchor="end">1B</text><text x="62.0" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">start</text><text x="114.3" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2020</text><text x="166.6" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2021</text><text x="218.9" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2022</text><text x="271.1" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2023</text><text x="323.4" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2024</text><text x="375.7" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2025</text><text x="428.0" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2026</text><path d="M62.0 246.0 L114.3 215.5 L166.6 204.3 L218.9 175.9 L271.1 170.9 L323.4 136.4 L375.7 100.6 L428.0 57.9" fill="none" stroke="#a87a12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="428.0" cy="57.9" r="4" fill="#a87a12"/><path d="M62.0 246.0 L114.3 230.1 L166.6 224.4 L218.9 210.4 L271.1 207.6 L323.4 175.9 L375.7 137.9 L428.0 81.3" fill="none" stroke="#1d7a4c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/><circle cx="428.0" cy="81.3" r="4" fill="#1d7a4c"/><path d="M62.0 246.0 L114.3 244.8 L166.6 246.0 L218.9 246.9 L271.1 247.1 L323.4 224.0 L375.7 194.9 L428.0 113.1" fill="none" stroke="#1b1a16" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><circle cx="428.0" cy="113.1" r="4" fill="#1b1a16"/></svg><ul class="bt-legend"><li><span class="sw" style="background:#a87a12"></span>SEVEN TRES 標準</li><li><span class="sw" style="background:#1d7a4c"></span>SEVEN TRES 控えめ</li><li><span class="sw" style="background:#1b1a16"></span>AURUM SEVEN（標準）</li></ul><figcaption class="small">The vertical scale is logarithmic. In 2026, SEVEN TRES runs to 19 December and AURUM SEVEN alone to 12 December.</figcaption></figure>
 </div></section>
 
 <section class="band"><div class="wrap">

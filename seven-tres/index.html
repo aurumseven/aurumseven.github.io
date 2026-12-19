@@ -80,13 +80,8 @@
   </div>
   <div>
     <h2>テストの成績</h2>
-    <table class="tbl">
-      <tr><th>内容</th><th>最後の残高</th><th>最大の下落</th><th>マイナスの年</th></tr>
-      <tr><td>AURUM SEVEN だけ</td><td>約52倍</td><td>約20%</td><td>3年</td></tr>
-      <tr><td>標準</td><td>約269倍</td><td>約20%</td><td>0年</td></tr>
-      <tr><td>控えめ</td><td>約133倍</td><td>約18%</td><td>0年</td></tr>
-    </table>
-    <p class="small">2020年1月〜2026年12月、100万円で、ストラテジーテスターで回した結果です。将来の成績を約束するものではありません。デモでのフォワードテストは、2026年12月に始まったばかりです。</p>
+    <p>結果の表と、年ごとの推移は、下の「バックテストデータ」にあります。</p>
+    <p class="small"><a href="#backtest">バックテストデータへ</a></p>
   </div>
 </div></section>
 
@@ -105,6 +100,19 @@
     <p>まずデモ口座で動かしてください。チャートは、ゴールド（XAUUSD）の1分足に1つだけ付けます（ドル円は自動で見ます）。</p>
     <p>付けると「エキスパート」タブに「ライセンスキーの確認」の行が出ます。先行版は、デモ口座とストラテジーテスターで、期限なしでずっと使えます。</p>
   </div>
+</div></section>
+
+<section class="band" id="backtest"><div class="wrap">
+  <h2>バックテストデータ（2020年1月〜2026年12月）</h2>
+  <p class="lead" style="margin-top:0">ストラテジーテスターで、100万円から始めて回した結果です。AURUM SEVEN だけの結果も並べています。将来の成績を約束するものではありません。</p>
+  <h3>テストの条件</h3>
+  <table class="tbl"><tr><th>参考の証券会社</th><td>Vantage（Vantage Trading Ltd、MT5。銘柄 XAUUSD+、USDJPY+）</td></tr><tr><th>足</th><td>M1（1分足）。一部の手法は1時間足の合図を使います</td></tr><tr><th>ティック</th><td>リアルティック。テスターのヒストリー品質は40%（99%で回した別の結果は、最後の残高が約5%だけ多い程度でした）</td></tr><tr><th>証拠金情報</th><td>初期証拠金 1,000,000円（JPY）、レバレッジ 1:200。テストの証拠金維持率は333〜366%</td></tr><tr><th>期間</th><td>2020年1月1日〜2026年12月19日</td></tr><tr><th>設定</th><td>先行版 1.03。AI-4 は見習い、コスト上限の自動調整なし</td></tr></table>
+  <h3>結果の比べ</h3>
+  <div class="tblwrap"><table class="tbl bt"><tr><th></th><th>SEVEN TRES 標準</th><th>SEVEN TRES 控えめ</th><th>AURUM SEVEN（標準）</th></tr><tr><th>総損益</th><td>+2億6,948万円</td><td>+1億3,391万円</td><td>+5,138万円</td></tr><tr><th>PF（プロフィットファクター）</th><td>1.51</td><td>1.57</td><td>2.06</td></tr><tr><th>取引数</th><td>4,535</td><td>4,542</td><td>1,186</td></tr><tr><th>残高の最大の下落（相対）</th><td>20%</td><td>18%</td><td>20%</td></tr><tr><th>証拠金の最大の下落（相対）</th><td>22%</td><td>22%</td><td>24%</td></tr><tr><th>マイナスの年</th><td>0</td><td>0</td><td>3</td></tr></table></div>
+  <h3>年末の残高</h3>
+  <div class="tblwrap"><table class="tbl bt"><tr><th>年末</th><th>SEVEN TRES 標準</th><th>SEVEN TRES 控えめ</th><th>AURUM SEVEN（標準）</th></tr><tr><th>2020</th><td>248万円</td><td>161万円</td><td>104万円</td></tr><tr><th>2021</th><td>346万円</td><td>190万円</td><td>100万円</td></tr><tr><th>2022</th><td>806万円</td><td>289万円</td><td>97万円</td></tr><tr><th>2023</th><td>935万円</td><td>314万円</td><td>97万円</td></tr><tr><th>2024</th><td>2,610万円</td><td>807万円</td><td>193万円</td></tr><tr><th>2025</th><td>7,581万円</td><td>2,496万円</td><td>458万円</td></tr><tr><th>2026</th><td>2.70億円</td><td>1.35億円</td><td>5,238万円</td></tr></table></div>
+  <h3>残高の推移</h3>
+  <figure class="bt-fig"><svg viewBox="0 0 440 280" role="img" aria-label="年末の残高の推移（対数の目盛り）" style="width:100%;max-width:560px;height:auto;display:block;margin:0 auto;font-family:inherit"><line x1="62" x2="428" y1="246.0" y2="246.0" stroke="var(--line)" stroke-width="1"/><text x="54" y="250.0" fill="var(--mute)" font-size="14" text-anchor="end">100万</text><line x1="62" x2="428" y1="168.7" y2="168.7" stroke="var(--line)" stroke-width="1"/><text x="54" y="172.7" fill="var(--mute)" font-size="14" text-anchor="end">1,000万</text><line x1="62" x2="428" y1="91.3" y2="91.3" stroke="var(--line)" stroke-width="1"/><text x="54" y="95.3" fill="var(--mute)" font-size="14" text-anchor="end">1億</text><line x1="62" x2="428" y1="14.0" y2="14.0" stroke="var(--line)" stroke-width="1"/><text x="54" y="18.0" fill="var(--mute)" font-size="14" text-anchor="end">10億</text><text x="62.0" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">開始</text><text x="114.3" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2020</text><text x="166.6" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2021</text><text x="218.9" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2022</text><text x="271.1" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2023</text><text x="323.4" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2024</text><text x="375.7" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2025</text><text x="428.0" y="268" fill="var(--mute)" font-size="14" text-anchor="middle">2026</text><path d="M62.0 246.0 L114.3 215.5 L166.6 204.3 L218.9 175.9 L271.1 170.9 L323.4 136.4 L375.7 100.6 L428.0 57.9" fill="none" stroke="#a87a12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="428.0" cy="57.9" r="4" fill="#a87a12"/><path d="M62.0 246.0 L114.3 230.1 L166.6 224.4 L218.9 210.4 L271.1 207.6 L323.4 175.9 L375.7 137.9 L428.0 81.3" fill="none" stroke="#1d7a4c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/><circle cx="428.0" cy="81.3" r="4" fill="#1d7a4c"/><path d="M62.0 246.0 L114.3 244.8 L166.6 246.0 L218.9 246.9 L271.1 247.1 L323.4 224.0 L375.7 194.9 L428.0 113.1" fill="none" stroke="#1b1a16" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><circle cx="428.0" cy="113.1" r="4" fill="#1b1a16"/></svg><ul class="bt-legend"><li><span class="sw" style="background:#a87a12"></span>SEVEN TRES 標準</li><li><span class="sw" style="background:#1d7a4c"></span>SEVEN TRES 控えめ</li><li><span class="sw" style="background:#1b1a16"></span>AURUM SEVEN（標準）</li></ul><figcaption class="small">縦の目盛りは対数です。2026年は12月19日まで、AURUM SEVEN だけは12月12日までの値です。</figcaption></figure>
 </div></section>
 
 <section class="band"><div class="wrap">
