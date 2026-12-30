@@ -46,12 +46,12 @@
     }
     if (check.hidden || go.disabled) return;               // 2. 送る
     go.disabled = true; go.textContent = T.sending; err.hidden = true;
-    const d = new FormData();
-    d.append("access_key", key); d.append("subject", T.subject); d.append("from_name", T.from); d.append("email", v[2]);
-    [0, 1, 3, 4].forEach(i => d.append(T.L[i], v[i] || T.none)); d.append(T.page, location.origin + location.pathname);
-    if (f.botcheck.checked) d.append("botcheck", "true");
+    // JSON で送る（FormData だと、日本語の項目名が届いたメールで文字化けする）
+    const d = { access_key: key, subject: T.subject + " " + v[0] + " / " + v[1], from_name: T.from, email: v[2] };
+    [0, 1, 3, 4].forEach(i => { d[T.L[i]] = v[i] || T.none; }); d[T.page] = location.origin + location.pathname;
+    if (f.botcheck.checked) d.botcheck = true;
     const c = new AbortController(), tm = setTimeout(() => c.abort(), 20000);
-    fetch("https://api.web3forms.com/submit", { method: "POST", body: d, headers: { Accept: "application/json" }, signal: c.signal })
+    fetch("https://api.web3forms.com/submit", { method: "POST", body: JSON.stringify(d), headers: { "Content-Type": "application/json", Accept: "application/json" }, signal: c.signal })
       .then(r => r.json().then(j => { if (!r.ok || !j.success) throw new Error(r.status); }))
       .then(() => { rows($("af-sent"), v); f.reset(); step(3); })
       .catch(() => {
