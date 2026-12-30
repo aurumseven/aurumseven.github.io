@@ -150,10 +150,14 @@ details.faqi[open] summary::after{content:"−"}
 details.faqi p{margin:10px 0 0}
 
 /* ===== 右に余白があるときは改行しない（body に class="wide"） ===== */
-.wide{word-break:auto-phrase}
-.wide p,.wide .lead,.wide .note-box{max-width:none}
+.wide{word-break:auto-phrase;line-break:strict}
+.wide p,.wide .lead,.wide .note-box,.wide .ver{max-width:none}
+.wide .pts li,.wide .pcard p{text-wrap:pretty}   /* 短い文: 最後の行が1語だけにならないように */
+.wide h1 small,.wide h2,.wide h3{text-wrap:balance}
 .wide .note-box{width:fit-content;max-width:100%}
 .nb{display:inline-block}
+body>.crumbs{max-width:calc(1240px + 10vw);margin-inline:auto;padding-inline:max(5vw,16px,env(safe-area-inset-left,0px))}   /* 画面の端にくっつかないように、下の本文とそろえる */
+.bt-fig svg{overflow:visible}   /* 右端の年が切れないように */
 
 /* ===== いいね！（ハート）ボタン ===== */
 .like{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:700 16px/1.2 "Zen Kaku Gothic New",sans-serif;cursor:pointer}
