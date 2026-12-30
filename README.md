@@ -6,10 +6,11 @@ MT5で動く自動売買EAの製品ページです（GitHub Pages で公開）�
 - `/` … 製品一覧（日本語）
 - `/aurum-seven/` … AURUM SEVEN（体験版・製品版）
 - `/seven-tres/` … AURUM SEVEN TRES（先行版・製品版の予定）
+- `/vantage/` … Vantage Trading の紹介と新EAの無償提供（Coming Soon。日本語だけ。紹介リンクが届いたら `b-open` と `b-apply` のボタンを開ける）
 - `/legal/` … 特定商取引法に基づく表記・利用規約・プライバシーポリシー（旧い場所 `/tokushoho.html` などは転送）
 - `/thanks.html` … ご購入のあとのページ（Stripe の完了ページ）
 - `/en/` … Products（英語）。製品ページは `/en/aurum-seven/`、`/en/seven-tres/`
-- `/assets/` … 共通の CSS と JavaScript（`site.css`、`downloads.js`、`aurum-fig.js`）
+- `/assets/` … 共通の CSS と JavaScript（`site.css`、`downloads.js`、`aurum-fig.js`、`like.js` = いいね！ボタン）
 
 ## 製品を追加するとき
 1. 製品のフォルダを作る（例 `/new-product/` と `/en/new-product/`）。`/seven-tres/index.html` をもとにする
