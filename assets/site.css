@@ -195,3 +195,25 @@ body>.crumbs{max-width:calc(1240px + 10vw);margin-inline:auto;padding-inline:max
 .fl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0 0 14px}
 .fl dt{color:var(--mute);font-size:14px;line-height:1.7}.fl dd{margin:0;font-weight:700;overflow-wrap:anywhere;white-space:pre-wrap}
 @media(max-width:600px){.fl{grid-template-columns:minmax(0,1fr);gap:0}.fl dd{margin-bottom:10px}.af .fbtn{width:100%}}
+/* すでに口座をお持ちの方（紹介ページ） */
+.card .spec a{color:#e0b54a}
+.exi{align-items:center;margin-top:20px}
+.exs{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.exs li{margin:0;counter-increment:s;position:relative;padding:2px 0 0 44px;min-height:32px}
+.exs li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--gold2);color:var(--ink);font-weight:700;display:grid;place-items:center}
+.idbox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;width:fit-content;max-width:100%;margin:20px 0 14px;padding:12px 18px;border:1px solid var(--gold);border-radius:6px;background:var(--card)}
+.idbox span{font-size:14px;color:var(--mute)}
+.idbox b{font-size:28px;line-height:1.2;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.idbox button{font:700 15px/1.2 "Zen Kaku Gothic New",sans-serif;min-height:44px;min-width:9.5em;padding:8px 16px;border-radius:4px;border:0;background:var(--gold);color:#1b1406;cursor:pointer}
+.idbox button[hidden]{display:none}
+.idbox button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.mock{margin:0;max-width:520px;width:100%;justify-self:center}
+.mock>div{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:clamp(14px,2.5vw,24px);display:grid;gap:14px}
+.mock p{margin:0 0 6px;font-size:13px;font-weight:700}
+.mock .ch{display:flex;flex-wrap:wrap;gap:8px}
+.mock .ch span{font-size:13px;padding:6px 14px;border:1px solid var(--line);border-radius:4px;color:var(--mute)}
+.mock .ch .on{border-color:var(--gold);color:var(--ink);font-weight:700}
+.mock .hit{border:2px solid var(--stop);border-radius:6px;padding:12px}
+.mock .hit div{border:1px solid var(--line);border-radius:4px;background:var(--bg);padding:8px 12px;font-weight:700;letter-spacing:.06em}
+.mock figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+@media(max-width:480px){.idbox{width:auto}.idbox button{width:100%}}
