@@ -1,5 +1,5 @@
 // 申請フォーム（紹介ページ）。送り先は Web3Forms → 当サイトのメール。
-// <form id="apply-form" data-key="…"> の data-key に Web3Forms のアクセスキーを入れると、フォームとボタンが開きます。空の間は「準備中」のまま、フォームは出ません。
+// <form id="apply-form" data-key="…"> の data-key に Web3Forms のアクセスキーを入れると、ボタンが使えます。フォームはふだん隠れていて、ボタンを押すか、アドレスの最後が #apply のときに開きます。空の間は、フォームは出ません。
 // アクセスキーは公開してよい番号です（このフォームからメールを送れるだけ）。ライセンスキーや合言葉は、ここには入れないでください。
 (function () {
   const f = document.getElementById("apply-form"), sec = document.getElementById("apply"), btn = document.getElementById("b-apply");
@@ -18,7 +18,12 @@
     L: ["MT5 account number", "EA", "Email for our reply", "Name", "Anything to add"], none: "(none)", page: "Page"
   };
   const $ = id => document.getElementById(id), input = $("af-input"), check = $("af-check"), done = $("af-done"), err = $("af-err"), list = $("af-list"), go = $("af-go");
-  sec.hidden = false; btn.href = "#apply"; btn.removeAttribute("aria-disabled"); btn.textContent = btn.dataset.open;
+  btn.href = "#apply"; btn.removeAttribute("aria-disabled"); btn.textContent = btn.dataset.open;
+  btn.setAttribute("aria-controls", "apply"); btn.setAttribute("aria-expanded", "false");
+  const h = sec.querySelector("h2"); h.tabIndex = -1;
+  const open = () => { sec.hidden = false; btn.setAttribute("aria-expanded", "true"); sec.scrollIntoView(); h.focus({ preventScroll: true }); };
+  btn.addEventListener("click", e => { e.preventDefault(); open(); });
+  const byHash = () => { if (location.hash === "#apply") open(); }; addEventListener("hashchange", byHash); byHash();
 
   // 全角の数字を半角にして、空白とハイフンを取る
   const num = s => s.normalize("NFKC").replace(/[\s\-‐ー−]/g, "");
