@@ -181,6 +181,7 @@ body>.crumbs{max-width:calc(1240px + 10vw);margin-inline:auto;padding-inline:max
 .af input:focus-visible,.af textarea:focus-visible,.af .fbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .af .opt{display:flex;gap:10px;align-items:flex-start;padding:9px 0;cursor:pointer}
 .af .opt input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--gold)}
+.af .opt small{display:block;font-size:14px;line-height:1.5;color:var(--mute)}
 .af a{color:var(--gold)}
 .req,.optl{font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:4px;white-space:nowrap}
 .req{background:var(--gold2);color:var(--ink)}.optl{color:var(--mute);border:1px solid var(--line);font-weight:400}
