@@ -5,6 +5,7 @@
   const btns = [...document.querySelectorAll("button[data-like]")]; if (!btns.length) return;
   const m = document.querySelector('meta[name="site-goatcounter"]'), gc = m ? m.content.trim() : "";
   const on = /^[a-z0-9-]+$/.test(gc);
+  const ja = document.documentElement.lang === "ja", thanks = ja ? "ありがとうございます！" : "Thank you!";
   const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 
@@ -27,8 +28,8 @@
     const name = "like-" + b.dataset.like, key = "au7-" + name;
     const label = b.querySelector(".like-t"), num = b.querySelector(".like-n");
     let total = null; b.hidden = false;
-    const show = () => { if (num && total !== null && total > 0) { num.textContent = total.toLocaleString("ja-JP"); num.hidden = false; } };
-    const mark = () => { b.setAttribute("aria-pressed", "true"); if (label) label.textContent = "ありがとうございます！"; };
+    const show = () => { if (num && total !== null && total > 0) { num.textContent = total.toLocaleString(ja ? "ja-JP" : "en-US"); num.hidden = false; } };
+    const mark = () => { b.setAttribute("aria-pressed", "true"); if (label) label.textContent = thanks; };
     if (get(key)) mark();
     b.addEventListener("click", () => {
       if (b.getAttribute("aria-pressed") === "true") return;
