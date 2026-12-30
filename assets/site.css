@@ -149,6 +149,12 @@ details.faqi summary::after{content:"+";position:absolute;right:4px;top:-2px;fon
 details.faqi[open] summary::after{content:"−"}
 details.faqi p{margin:10px 0 0}
 
+/* ===== 右に余白があるときは改行しない（body に class="wide"） ===== */
+.wide{word-break:auto-phrase}
+.wide p,.wide .lead,.wide .note-box{max-width:none}
+.wide .note-box{width:fit-content;max-width:100%}
+.nb{display:inline-block}
+
 /* ===== いいね！（ハート）ボタン ===== */
 .like{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:700 16px/1.2 "Zen Kaku Gothic New",sans-serif;cursor:pointer}
 .like svg{fill:none;stroke:#e0325c;stroke-width:2;stroke-linejoin:round}

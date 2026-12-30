@@ -19,12 +19,12 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=3">
 </head>
-<body>
+<body class="wide">
 <section class="band"><div class="wrap">
   <nav class="crumbs" aria-label="階層" style="margin-bottom:14px"><a href="../">製品一覧</a> › <span aria-current="page">Vantage Trading 限定の新EA</span></nav>
-  <h1>Coming Soon<small>Vantage Trading の口座開設で、新しいEAを無償で</small></h1>
+  <h1>Coming Soon<small><span class="nb">Vantage Trading の口座開設で、</span><span class="nb">新しいEAを無償で</span></small></h1>
   <p class="lead">当サイトの紹介リンクから Vantage Trading の口座を開設してくださった方に限り、いま開発中の新しい自動売買EAを、無償でお渡しする予定です。</p>
-  <div class="note-box"><p><b>受付は、まだ始まっていません。</b>紹介リンクの準備ができしだい、このページで受付を始めます。対象は紹介リンクから開設した口座だけなので、口座の開設は、それまでお待ちください。</p></div>
+  <div class="note-box"><p><b>受付は、まだ始まっていません。</b>紹介リンクの準備ができしだい、このページで受付を始めます。<br>対象は紹介リンクから開設した口座だけなので、口座の開設は、それまでお待ちください。</p></div>
   <div class="cta-row">
     <a class="btn-link" id="b-open-top" aria-disabled="true">口座を開設する（準備中）</a>
     <a class="btn-link ghost" href="#flow">お渡しまでの流れを見る</a>
@@ -44,7 +44,7 @@
     </div>
     <div class="card">
       <h3>2. メールで申請</h3>
-      <div class="spec">MT5の口座番号と、使いたいEAを、メールでお知らせください。パスワードは必要ありません。</div>
+      <div class="spec">MT5の口座番号と使いたいEAを、メールでお知らせください。パスワードは不要です。</div>
       <!-- 受付を始めるとき: href を mailto:aurum7support@gmail.com にして、aria-disabled と「（準備中）」を外す -->
       <a class="btn" id="b-apply" aria-disabled="true">メールで申請する（準備中）</a>
     </div>
@@ -60,9 +60,9 @@
   <h2>使うEAを選べます</h2>
   <p class="lead" style="margin-top:0">EAは2つあります。どちらか1つだけでも、2つ同時でも動かせます。</p>
   <div class="ai">
-    <div class="aic"><span class="no">1つだけ</span><h3>ドル円・NAS100 のEA</h3><p>ドル円の2つの手法と、NAS100の1つの手法を、1つのチャートで動かします。</p></div>
-    <div class="aic"><span class="no">1つだけ</span><h3>ゴールドのEA</h3><p>ゴールド（XAUUSD）の1分足の押し目と勢い、1時間足のスクイーズを、1つのチャートで動かします。</p></div>
-    <div class="aic"><span class="no">2つ同時に</span><h3>両方をいっしょに</h3><p>同じ口座で2つのEAを動かします。リスクは、2つを合わせて上限を超えないように管理します。</p></div>
+    <div class="aic"><span class="no">1つだけ</span><h3>ドル円・NAS100 のEA</h3><p>ドル円の2つの手法と、NAS100の1つの手法で売買します。</p></div>
+    <div class="aic"><span class="no">1つだけ</span><h3>ゴールドのEA</h3><p>ゴールドの1分足の押し目と勢い、1時間足のスクイーズで売買します。</p></div>
+    <div class="aic"><span class="no">2つ同時に</span><h3>両方をいっしょに</h3><p>同じ口座で2つのEAを動かします。リスクの上限は、2つを合わせて管理します。</p></div>
   </div>
 </div></section>
 
@@ -78,8 +78,8 @@
   <div>
     <h2>口座タイプ</h2>
     <p>現時点で、<b>口座タイプの制限はありません</b>。</p>
-    <p>スプレッドや手数料は口座タイプによって違うため、取引の回数や成績も変わります。</p>
-    <p>EAは MetaTrader 5（MT5）用です。Windows のパソコンかVPSで動かします。</p>
+    <p>スプレッドや手数料が違うため、取引の回数や成績は変わります。</p>
+    <p>EAは MT5 用です。Windows のパソコンかVPSで動かします。</p>
   </div>
 </div></section>
 
@@ -87,7 +87,8 @@
   <h2>ご確認ください</h2>
   <div class="risk">
     <p>自動売買でも、資金が減ることがあります。利益を約束するものではありません。</p>
-    <p>Vantage Trading は海外の業者で、日本の金融商品取引業の登録を受けていません。関東財務局が<a href="https://lfb.mof.go.jp/kantou/rizai/pagekthp033000425.html" rel="noopener" style="color:var(--gold)">警告を公表</a>しています。口座を開設するかどうかは、ご自身で判断してください。</p>
+    <p>Vantage Trading は海外の業者で、日本の金融商品取引業の登録を受けていません。関東財務局が、<a href="https://lfb.mof.go.jp/kantou/rizai/pagekthp033000425.html" rel="noopener" style="color:var(--gold)">警告を公表</a>しています。</p>
+    <p>口座を開設するかどうかは、ご自身で判断してください。</p>
     <p>当サイトは、Vantage Trading の公式サイトではありません。EAは当サイトが開発したもので、Vantage Trading の製品ではありません。</p>
     <p>EAは開発中です。内容や条件は、受付を始めるまでに変わることがあります。</p>
   </div>
