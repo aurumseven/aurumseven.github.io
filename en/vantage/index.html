@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../../assets/site.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=5">
 </head>
 <body class="wide">
 <nav class="langbar" aria-label="言語 / Language"><a href="../../vantage/" lang="ja" hreflang="ja">日本語</a><span aria-hidden="true">/</span><a href="../../en/vantage/" lang="en" hreflang="en" aria-current="page">English</a></nav>
@@ -46,10 +46,10 @@
       <a class="btn" id="b-open" href="https://www.vantagetradings.com/open-live-account/?affid=NzE0MTg3OA==" target="_blank" rel="sponsored noopener">Open an account</a>
     </div>
     <div class="card">
-      <h3>2. Apply by email</h3>
-      <div class="spec">Email us your MT5 account number and the EA you want. We never need your password.</div>
-      <!-- When applications open: set href to mailto:aurum7support@gmail.com, then remove aria-disabled and "(coming soon)" -->
-      <a class="btn" id="b-apply" aria-disabled="true">Apply by email (coming soon)</a>
+      <h3>2. Apply with the form</h3>
+      <div class="spec">Send your MT5 account number and the EA you want with the form. We never need your password.</div>
+      <!-- When applications open: put the key in data-key of the form below; this button opens too -->
+      <a class="btn" id="b-apply" aria-disabled="true" data-open="Go to the form">Apply with the form (coming soon)</a>
     </div>
     <div class="card">
       <h3>3. Receive the EA</h3>
@@ -57,6 +57,48 @@
       <div><span class="num">Free</span> <span class="unit">no charge for the EA</span></div>
     </div>
   </div>
+</div></section>
+
+<!-- 申請フォーム: data-key に Web3Forms のアクセスキーを入れると開く（日英の2ページとも）。空の間は出ない。動きは assets/apply.js -->
+<section class="band" id="apply" hidden><div class="wrap">
+  <h2>Application form</h2>
+  <p class="lead" style="margin-top:0">If you opened your account through our link, apply here.</p>
+  <form id="apply-form" class="af" data-key="" novalidate>
+    <div id="af-input">
+      <div class="fld"><label for="f-acc">MT5 account number <span class="req">required</span></label>
+        <input id="f-acc" name="account" type="text" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="e.g. 12345678" aria-describedby="h-acc e-acc">
+        <p class="hint" id="h-acc">The live account the EA will run on. The license key works only with this number.</p><p class="ferr" id="e-acc" hidden></p></div>
+      <fieldset class="fld"><legend>EA you want <span class="req">required</span></legend>
+        <label class="opt"><input type="radio" name="ea" value="Both"> Both</label>
+        <label class="opt"><input type="radio" name="ea" value="USD/JPY and NAS100 EA"> USD/JPY and NAS100 EA</label>
+        <label class="opt"><input type="radio" name="ea" value="Gold EA"> Gold EA</label>
+        <p class="ferr" id="e-ea" hidden></p></fieldset>
+      <div class="fld"><label for="f-mail">Email for our reply <span class="req">required</span></label>
+        <input id="f-mail" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="h-mail e-mail">
+        <p class="hint" id="h-mail">We send the EA file and the license key to this address.</p><p class="ferr" id="e-mail" hidden></p></div>
+      <div class="fld"><label for="f-name">Name (nickname is fine) <span class="optl">optional</span></label>
+        <input id="f-name" name="uname" type="text" autocomplete="nickname" maxlength="60"></div>
+      <div class="fld"><label for="f-memo">Anything to add <span class="optl">optional</span></label>
+        <textarea id="f-memo" name="memo" rows="3" maxlength="600"></textarea></div>
+      <div class="fld"><label class="opt"><input type="checkbox" name="mine" aria-describedby="e-mine"> <span>I opened this account through the referral link on this site</span></label><p class="ferr" id="e-mine" hidden></p>
+        <label class="opt"><input type="checkbox" name="agree" aria-describedby="e-ok"> <span>I agree to the <a href="../../legal/privacy.html" target="_blank" rel="noopener" lang="ja">privacy policy (Japanese)</a></span></label><p class="ferr" id="e-ok" hidden></p></div>
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <button class="fbtn" type="submit">Review</button>
+      <p class="hint">Please do not write your password. We will never ask for it.</p>
+    </div>
+    <div id="af-check" hidden>
+      <h3 id="af-check-h" tabindex="-1">Send these details?</h3>
+      <dl id="af-list" class="fl"></dl>
+      <p class="hint">Please check the account number once more.</p>
+      <p class="ferr" id="af-err" tabindex="-1" role="alert" hidden></p>
+      <div class="frow"><button class="fbtn" id="af-go" type="submit">Send this</button><button class="fbtn ghost" id="af-back" type="button">Edit</button></div>
+    </div>
+    <div id="af-done" hidden>
+      <h3 id="af-done-h" tabindex="-1">We received your application</h3>
+      <dl id="af-sent" class="fl"></dl>
+      <p>Once we confirm the account was opened through our link, we will email you. If you do not hear from us, please check your spam folder.</p>
+    </div>
+  </form>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -99,5 +141,6 @@
 </div></section>
 <footer class="band"><div class="wrap"><a href="../../legal/tokushoho.html" lang="ja">Legal notice (Japanese)</a>　<a href="../../legal/terms.html" lang="ja">Terms (Japanese)</a>　<a href="../../legal/privacy.html" lang="ja">Privacy policy (Japanese)</a>　Contact aurum7support@gmail.com<br>AURUM SEVEN · Trading involves risk. Use it at your own discretion.<span id="gcnote" hidden> This page only counts visits and likes (it does not record who visited).</span></div></footer>
 <script src="../../assets/like.js?v=2"></script>
+<script src="../../assets/apply.js?v=1"></script>
 </body>
 </html>

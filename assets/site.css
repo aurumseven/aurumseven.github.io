@@ -170,3 +170,27 @@ body>.crumbs{max-width:calc(1240px + 10vw);margin-inline:auto;padding-inline:max
 .like.pop svg{animation:likepop .35s ease-out}
 @keyframes likepop{40%{transform:scale(1.35)}}
 @media(prefers-reduced-motion:reduce){.like.pop svg{animation:none}}
+/* 申請フォーム（紹介ページ） */
+.af{max-width:640px;margin-top:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:clamp(16px,3vw,28px)}
+.af .fld{border:0;margin:0 0 20px;padding:0;min-width:0}
+.af .fld>label:not(.opt),.af legend{display:block;font-weight:700;margin:0 0 6px;padding:0}
+.af input[type=text],.af input[type=email],.af textarea{width:100%;box-sizing:border-box;font:16px/1.5 "Zen Kaku Gothic New",sans-serif;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--mute) 70%,transparent);border-radius:4px;padding:10px 12px;min-height:44px}
+.af textarea{resize:vertical}
+.af ::placeholder{color:var(--mute);opacity:.8}
+.af [aria-invalid=true]{border-color:var(--stop);outline:1px solid var(--stop)}
+.af input:focus-visible,.af textarea:focus-visible,.af .fbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.af .opt{display:flex;gap:10px;align-items:flex-start;padding:9px 0;cursor:pointer}
+.af .opt input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--gold)}
+.af a{color:var(--gold)}
+.req,.optl{font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:4px;white-space:nowrap}
+.req{background:var(--gold2);color:var(--ink)}.optl{color:var(--mute);border:1px solid var(--line);font-weight:400}
+.af .hint{font-size:14px;color:var(--mute);margin:6px 0 0}
+.af .ferr{font-size:14px;font-weight:700;color:var(--stop);margin:6px 0 0}
+.af h3{font-size:20px;margin:0 0 12px}.af h3:focus,.af .ferr:focus{outline:0}
+.fbtn{font:700 16px "Zen Kaku Gothic New",sans-serif;min-height:48px;padding:12px 24px;border-radius:4px;border:1px solid transparent;background:#e0b54a;color:#1b1406;cursor:pointer}
+.fbtn:hover{background:#ecc461}.fbtn:disabled{background:#6f6350;color:#e9e0cf;cursor:default}
+.fbtn.ghost{background:transparent;color:var(--ink);border-color:var(--gold)}
+.frow{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.fl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0 0 14px}
+.fl dt{color:var(--mute);font-size:14px;line-height:1.7}.fl dd{margin:0;font-weight:700;overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:600px){.fl{grid-template-columns:minmax(0,1fr);gap:0}.fl dd{margin-bottom:10px}.af .fbtn{width:100%}}
